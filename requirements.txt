@@ -1,0 +1,21 @@
+# HTTP client for API calls
+httpx==0.27.0
+
+# Solana blockchain libraries
+solders==0.21.0
+solana==0.34.3
+
+# SPL Token support
+spl-token==0.2.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Base58 encoding/decoding
+base58==2.1.1
+
+# JSON handling (built-in, but ensuring compatibility)
+# Standard library - no install needed
+
+# Async support (built-in in Python 3.7+)
+# Standard library - no install needed
